@@ -1,27 +1,75 @@
-# Earthquake Visualizer
+# 🌍 Earthquake Visualizer
 
-A small React + Vite app that visualizes recent earthquakes using the USGS GeoJSON feed and react-leaflet.
+An interactive web application that visualizes recent earthquake activity around the world using real-time data from the **USGS Earthquake API**. Built with React, Vite, Tailwind CSS, and React-Leaflet for a clean and modern user experience.
 
-## Features
-- Interactive world map with markers for earthquakes (last day).
-- Popup with magnitude, place, and time.
-- Filter by minimum magnitude.
-- Responsive design with Tailwind CSS.
+🔗 **[Live Demo →](https://ankit-earthquake-visualizer.netlify.app/)**
 
-## How to run locally
-1. Ensure you have **Node.js (v16+)** and **npm** or **pnpm** installed.
-3. Install dependencies:
+## 🔥 Features
+
+* ✅ Interactive world map powered by **Leaflet**
+* 🌐 Real-time earthquake data from **USGS API**
+* 🎯 Filter earthquakes by **minimum magnitude**
+* 📍 Popups with detailed info (location, magnitude, depth, time, link to USGS)
+* ⚡ Fast and responsive UI with **React + Vite**
+* 🎨 Styled with **Tailwind CSS** for a sleek design
+* 🔄 Refresh button to reload latest data
+
+## 🛠️ Tech Stack
+
+* **React** (with Vite)
+* **Tailwind CSS**
+* **React-Leaflet & Leaflet**
+* **USGS Earthquake GeoJSON API**
+
+## 📂 Folder Structure
+
+```
+earthquake-visualizer/
+├── index.html          # Main entry point
+├── vite.config.js      # Vite configuration
+├── tailwind.config.cjs # Tailwind setup
+├── postcss.config.cjs  # PostCSS setup
+├── src/
+│   ├── App.jsx         # Main app component
+│   ├── main.jsx        # React entry point
+│   ├── styles.css      # Tailwind imports & global styles
+│   ├── utils/
+│   │   └── magToColor.js # Utility for magnitude color coding
+│   └── components/
+│       └── MapView.jsx # Map component with earthquake markers
+└── README.md           # You're reading it!
+```
+
+## 🚧 How to Run Locally
+
+1. **Clone this repo**
+
+   ```bash
+   git clone https://github.com/ankit-2222/Earthquake-Visualizer.git
+   ```
+
+2. **Navigate to the project folder**
+
+   ```bash
+   cd Earthquake-Visualizer
+   ```
+
+3. **Install dependencies**
+
    ```bash
    npm install
    ```
-4. Run the dev server:
+
+4. **Run the development server**
+
    ```bash
    npm run dev
    ```
-5. Open the printed local address in your browser (e.g. http://localhost:5173).
 
-## Notes
-- The app fetches data from: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson
-- If markers don't appear immediately, check console/network for fetch errors.
+5. Open the local URL shown in your terminal (e.g. `http://localhost:5173`)
 
-Good luck with your submission!
+
+## 📬 Contact
+
+**Developer:** Ankit Mahapatra
+📧 [ankitmahapatra8018@gmail.com](mailto:ankitmahapatra8018@gmail.com)
